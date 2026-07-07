@@ -8,7 +8,7 @@
 
 | 프로젝트 | 한 줄 소개 | 상태 |
 |---|---|---|
-| [ai-nexus](https://github.com/Capernaum-user/ai-nexus) | Gemini(두뇌) + Claude(손) + Codex(감사) — 3-AI 교차검증 오케스트레이션 엔진, 14단계 파이프라인 | 공개 |
+| [ai-nexus](https://github.com/Capernaum-user/ai-nexus) | Gemini(두뇌) + Claude(손) + Codex(감사) — 3-AI 교차검증 오케스트레이션 엔진, 다단계 파이프라인 | 공개 |
 | [ai-terminal-pane-status](https://github.com/Capernaum-user/ai-terminal-pane-status) | 분할 터미널에서 여러 AI를 동시에 부릴 때 패널별 폴더·작업·상태를 보여주는 도구 — 원클릭 설치 | 공개 |
 | [근성 AI 지식허브](https://capernaum-user.github.io/geunseong-ai-hub/) | Obsidian → Quartz 자동 발행 개인 지식 사이트 | 🌐 운영 중 |
 | [portfolio](https://github.com/Capernaum-user/portfolio) | 프로젝트 산출물 모음 — IoT 관제 · 선박 응급의료 엣지 AI · AI 시스템 | 공개 |
