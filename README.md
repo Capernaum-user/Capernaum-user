@@ -8,12 +8,18 @@
 
 | 프로젝트 | 한 줄 소개 | 상태 |
 |---|---|---|
-| [ai-nexus](https://github.com/Capernaum-user/ai-nexus) | Gemini(두뇌) + Claude(손) + Codex(감사) — 3-AI 교차검증 오케스트레이션 엔진, 다단계 파이프라인 | 공개 |
-| [ai-terminal-pane-status](https://github.com/Capernaum-user/ai-terminal-pane-status) | 분할 터미널에서 여러 AI를 동시에 부릴 때 패널별 폴더·작업·상태를 보여주는 도구 — 원클릭 설치 | 공개 |
-| [근성 AI 지식허브](https://capernaum-user.github.io/geunseong-ai-hub/) | Obsidian → Quartz 자동 발행 개인 지식 사이트 | 🌐 운영 중 |
-| [portfolio](https://github.com/Capernaum-user/portfolio) | 프로젝트 산출물 모음 — IoT 관제 · 선박 응급의료 엣지 AI · AI 시스템 | 공개 |
-| Cosmos Knowledge | 무인 콘텐츠 파이프라인을 갖춘 자체 학습 플랫폼 — 매일 자동 브리핑 · TTS 팟캐스트 · 인포그래픽 · 지식 그래프 | 비공개 · 시연 가능 |
-| Agent Office v2 | 층별 전용 벡터DB(RAG)를 가진 4층 AI 가상 오피스 — 자연어→작업그래프 플래너, 암호서명 결재 | 비공개 · 시연 가능 |
+| [harness-engineering](https://github.com/Capernaum-user/harness-engineering) | Claude/Gemini/Codex 세션이 하나의 규칙을 따르게 만드는 17-document 거버넌스 템플릿 | 공개 · MIT |
+| [peek-bridge](https://github.com/Capernaum-user/peek-bridge) | Peek 데스크톱 스티키 앱의 무료 Obsidian 동반 플러그인 — 네트워크 접근·동적 코드 실행 없음 | 공개 · MIT |
+| [peek](https://github.com/Capernaum-user/peek) | Obsidian을 꺼도 화면에 남는 마크다운 스티커 앱 | 공개 |
+| [Cosmos Knowledge](https://capernaum-user.github.io/cosmos-knowledge/) | 무인 AI 파이프라인이 매일 밤 발행하는 지식 정원 | 🌐 운영 중 · 공개 |
+| [ai-terminal-pane-status](https://github.com/Capernaum-user/ai-terminal-pane-status) | 분할 터미널에서 여러 AI를 동시에 부릴 때 패널별 폴더·작업·상태를 보여주는 도구 — 원클릭 설치 | 공개 · MIT |
+| [live-maritime-medic](https://github.com/Capernaum-user/live-maritime-medic) | 선박 응급의료 엣지 AI 대시보드 — React 18 + Vite + Recharts, 라이브 데모 | 🌐 라이브 데모 |
+
+가동 중 대시보드: [duo-status](https://github.com/Capernaum-user/duo-status) — claude-duo 파이프라인 작업 현황 공개 보드(자동 발행 스냅샷)
+
+라이브 사이트: [duo-status](https://capernaum-user.github.io/duo-status/) · [cosmos-knowledge](https://capernaum-user.github.io/cosmos-knowledge/) · [geunseong-ai-hub](https://capernaum-user.github.io/geunseong-ai-hub/) · [peek](https://capernaum-user.github.io/peek/) · [live-maritime-medic](https://capernaum-user.github.io/live-maritime-medic/) · [harness-engineering](https://capernaum-user.github.io/harness-engineering/) · [이력서(PDF)](https://capernaum-user.github.io/cosmos-knowledge/assets/resume/portfolio.pdf)
+
+> cosmos-knowledge는 배포 산출물 저장소만 공개이며, 생성 파이프라인(로컬 스케줄러·야간 생성기)은 비공개로 운영됩니다.
 
 ## ⚙️ 일하는 방식
 
